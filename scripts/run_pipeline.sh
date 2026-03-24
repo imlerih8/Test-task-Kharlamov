@@ -54,6 +54,7 @@ conda deactivate
 
 COLMAP_SOURCE=""
 for candidate in \
+  "$ROOT/data/vipe/${SCENE}_colmap/$SCENE" \
   "$VIPE_OUT/${SCENE}_colmap/$SCENE" \
   "$VIPE_OUT/$SCENE" \
   "$VIPE_REPO/${SCENE}_colmap/$SCENE" \
